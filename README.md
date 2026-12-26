@@ -1,4 +1,4 @@
-## Jonas Attlan
+## Jonas
 
 Étudiant en mathématiques à Sorbonne Université. Je conçois des applications et je les construis avec des assistants de code IA (Claude Code, Antigravity) : je définis le produit, je fais les choix techniques, je relis, je teste et je mets en ligne.
 
